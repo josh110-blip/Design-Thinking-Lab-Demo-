@@ -1,0 +1,17 @@
+{
+  "name": "careerpath-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CareerPath AI — AI-powered career roadmap visualizer and smart assessment platform",
+  "scripts": {
+    "dev": "node run-dev.js",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix server && npm run build --prefix client",
+    "seed": "npm run seed --prefix server",
+    "start": "npm start --prefix server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,837 @@
+# MASTER DEVELOPMENT PROMPT: AI CAREER ROADMAP & SMART ASSESSMENT PLATFORM
+
+## 1. YOUR ROLE
+
+Act as a complete professional software development team consisting of:
+
+- Senior UI/UX Designer
+- Frontend Developer
+- Backend Developer
+- MongoDB Database Architect
+- AI/ML Engineer
+- Examination System Developer
+- Cybersecurity Engineer
+- Software Tester and QA Engineer
+
+Your responsibility is to design, develop, test, and deliver a complete production-style web application from scratch.
+
+Do not build a simple prototype with static pages. Build a functional full-stack application with working authentication, database persistence, AI integrations, examination functionality, and student progress tracking.
+
+Project name: CareerPath AI.
+
+## 2. PROJECT OBJECTIVE
+
+Build an AI-powered career development and examination platform inspired by:
+
+1. Roadmap.sh – Career roadmaps and structured learning paths.
+2. CodeTantra – Online examination interface and coding assessments.
+3. Modern LMS platforms – Daily assignments and student progress.
+4. AI assessment systems – Automated evaluation and personalized feedback.
+
+The application should help students:
+
+- Select their desired technology career.
+- Understand the skills required for that career.
+- Follow a structured learning roadmap.
+- Complete daily assignments.
+- Attend coding and MCQ examinations.
+- Attend communication assessments.
+- Receive AI-generated feedback and performance reports.
+- Track their career readiness over time.
+
+IMPORTANT: Use Roadmap.sh as a reference for learning-path structure and publicly accessible career roadmap information. Do not copy its branding, proprietary assets, or complete website. Attribute external roadmap resources appropriately and follow their licensing and usage terms.
+
+## 3. TECHNOLOGY STACK
+
+Use the following technology stack:
+
+Frontend:
+- React.js
+- Vite
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Lucide React
+- Monaco Editor for coding examinations
+
+Backend:
+- Node.js
+- Express.js
+- TypeScript
+- REST API architecture
+
+Database:
+- MongoDB Community Server installed locally on my Windows PC.
+- Mongoose ODM.
+- MongoDB Compass for database visualization.
+
+Authentication:
+- JWT authentication.
+- bcrypt password hashing.
+- Role-based access control.
+- Secure student sessions.
+
+AI:
+- Integrate an available free-tier AI API where possible.
+- Keep API keys in backend environment variables.
+- Build a modular AI provider service so the provider can be changed later.
+- Implement rule-based fallback evaluation when the AI API is unavailable.
+
+Do not assume an API is free without checking its current pricing and limits.
+
+Development:
+- Git and GitHub.
+- VS Code or Antigravity IDE.
+- npm.
+- Postman for API testing.
+
+## 4. DEVELOPMENT APPROACH
+
+Follow a strict phased development process.
+
+Do not generate the entire application in one uncontrolled operation.
+
+First create:
+- Project architecture.
+- System workflow.
+- UI wireframes.
+- Database schema.
+- API endpoint documentation.
+- Development roadmap.
+- Module dependencies.
+
+Create a DEVELOPMENT_PROGRESS.md file.
+
+Update this file after completing each module.
+
+After every phase:
+1. Run the application.
+2. Test the completed functionality.
+3. Fix errors.
+4. Verify database integration.
+5. Update documentation.
+6. Move to the next phase only when the current phase works.
+
+Do not leave buttons, forms, pages, or APIs as nonfunctional placeholders.
+
+# PHASE 1: UI/UX DESIGN AND SYSTEM ARCHITECTURE
+
+Before writing application code, create a complete UI/UX design.
+
+Design language:
+- Professional educational technology SaaS platform.
+- Primary colors: White and purple.
+- Purple gradient accents.
+- Clean typography.
+- Modern dashboard layouts.
+- Rounded cards.
+- Subtle shadows.
+- Smooth animations.
+- Responsive desktop, tablet, and mobile layouts.
+
+Create wireframes for:
+
+1. Landing page.
+2. Student signup.
+3. Student login.
+4. Student dashboard.
+5. Career selection.
+6. Career roadmap.
+7. Daily assignment portal.
+8. Examination instructions.
+9. MCQ examination.
+10. Coding examination.
+11. Camera and microphone permission screen.
+12. Exam result page.
+13. AI performance report.
+14. Student profile.
+15. Admin dashboard.
+
+Keep the design consistent throughout the application.
+
+# PHASE 2: LANDING PAGE
+
+Create an attractive professional landing page.
+
+Sections:
+
+- Navbar with logo, Features, Roadmaps, About, Login and Get Started.
+- Hero section explaining the platform.
+- Main CTA: Start Your Career Journey.
+- Career roadmap preview.
+- AI-powered examination preview.
+- Daily assignment preview.
+- Platform features.
+- How it works.
+- Student progress showcase.
+- FAQ.
+- Footer.
+
+CTA buttons must navigate to actual application pages.
+
+# PHASE 3: AUTHENTICATION AND SIGNUP
+
+Create separate student registration and login pages.
+
+Signup fields:
+- Full name.
+- Email address.
+- Password.
+- Confirm password.
+- College name.
+- Department.
+- Year of study.
+- Student registration number.
+
+Login fields:
+- Email.
+- Password.
+- Remember me.
+- Forgot password.
+
+Requirements:
+
+- Validate all fields.
+- Prevent duplicate email registrations.
+- Hash passwords using bcrypt.
+- Store student information in local MongoDB.
+- Never store plain-text passwords.
+- Implement JWT-based authentication.
+- Protect authenticated routes.
+- Implement logout.
+- Implement proper error messages.
+- Do not expose sensitive user data through APIs.
+
+After successful signup, redirect students to their profile setup.
+
+# PHASE 4: STUDENT PROFILE AND CAREER SELECTION
+
+Create a student onboarding workflow.
+
+Ask the student to provide:
+
+- Technical interests.
+- Current programming knowledge.
+- Existing technical skills.
+- Preferred programming languages.
+- Current skill level.
+- Desired career goal.
+- Daily learning availability.
+- Short-term career objectives.
+
+Career options:
+
+- Frontend Developer.
+- Backend Developer.
+- Full Stack Developer.
+- Java Developer.
+- Python Developer.
+- AI/ML Engineer.
+- Data Scientist.
+- Data Analyst.
+- DevOps Engineer.
+- Cybersecurity Engineer.
+- Cloud Engineer.
+- Software Engineer.
+
+Allow students to select their career goal.
+
+Save all information in MongoDB.
+
+Use the career goal to personalize the roadmap, assignments, and examination questions.
+
+# PHASE 5: CAREER ROADMAP MODULE
+
+This is one of the most important modules.
+
+Build an interactive career roadmap experience inspired by Roadmap.sh.
+
+Reference: https://roadmap.sh/
+
+Requirements:
+
+1. Retrieve or curate publicly available roadmap information from Roadmap.sh.
+2. Respect its licensing, attribution, and access restrictions.
+3. Organize learning topics into structured stages.
+4. Display prerequisite relationships.
+5. Show completed, pending, and currently learning topics.
+6. Allow students to mark topics as completed.
+7. Display learning resources for each topic.
+8. Track overall roadmap completion percentage.
+9. Provide a visual interactive roadmap.
+10. Save student progress in MongoDB.
+
+Example: Full Stack Developer Roadmap
+
+Stage 1: Programming Fundamentals
+- HTML
+- CSS
+- JavaScript
+- Git and GitHub
+
+Stage 2: Frontend Development
+- React
+- TypeScript
+- Responsive Design
+- State Management
+
+Stage 3: Backend Development
+- Node.js
+- Express.js
+- REST APIs
+- Authentication
+
+Stage 4: Database
+- MongoDB
+- SQL
+- Database Design
+
+Stage 5: Advanced Skills
+- Deployment
+- Testing
+- Docker
+- CI/CD
+
+Each roadmap topic should contain:
+- Topic name.
+- Description.
+- Difficulty.
+- Prerequisites.
+- Learning resources.
+- Completion status.
+- Related assignments.
+
+IMPORTANT:
+Do not hardcode one roadmap for every student. Support multiple career-specific roadmaps.
+
+# PHASE 6: DAILY ASSIGNMENT PORTAL
+
+Create a dedicated assignment dashboard.
+
+Features:
+
+- Daily assigned tasks.
+- Assignment title.
+- Description.
+- Difficulty level.
+- Estimated completion time.
+- Related roadmap topic.
+- Assignment deadline.
+- Submission interface.
+- Submission history.
+- AI evaluation.
+- Marks and feedback.
+- Daily learning streak.
+
+Assignment types:
+
+1. MCQ assignments.
+2. Programming assignments.
+3. Technical theory questions.
+4. Debugging exercises.
+5. Practical mini-projects.
+
+Workflow:
+
+1. Student logs in.
+2. System checks the selected career goal.
+3. System checks the student's roadmap progress.
+4. AI generates or selects suitable assignments.
+5. Student completes the assignment.
+6. Student submits the answer.
+7. AI evaluates the submission.
+8. System stores marks and feedback.
+9. Dashboard updates student progress.
+
+Implement a question bank fallback if the AI service is unavailable.
+
+Prevent students from repeatedly submitting identical assignments for unlimited marks.
+
+# PHASE 7: EXAMINATION SYSTEM — CODETANTRA-INSPIRED
+
+Develop a professional online examination system.
+
+The exam experience should resemble a structured coding examination platform such as CodeTantra.
+
+IMPORTANT: Create an original interface. Do not copy CodeTantra's proprietary interface or branding.
+
+Every examination should be based on the student's selected career goal and current learning progress.
+
+## A. Examination categories
+
+1. Multiple Choice Questions.
+2. Programming and Coding.
+3. Technical Knowledge.
+4. Debugging.
+5. Communication Skills.
+
+## B. Examination configuration
+
+Support:
+
+- Exam title.
+- Exam duration.
+- Total marks.
+- Question count.
+- Negative marking configuration.
+- Difficulty.
+- Question navigation.
+- Automatic submission when time expires.
+- Examination instructions.
+
+## C. MCQ examination interface
+
+Design a professional exam interface.
+
+Layout:
+
+Left:
+- Question navigation panel.
+- Question numbers.
+- Answered status.
+- Unanswered status.
+- Mark for review.
+
+Center:
+- Question.
+- Four answer options.
+- Save and next.
+- Previous question.
+
+Top:
+- Exam title.
+- Countdown timer.
+- Student details.
+
+Bottom:
+- Submit examination.
+
+## D. CODING EXAMINATION
+
+Integrate Monaco Editor.
+
+Features:
+
+- Code editor.
+- Language selection.
+- Java.
+- Python.
+- C.
+- C++.
+- Syntax highlighting.
+- Line numbers.
+- Code execution.
+- Sample input.
+- Custom input.
+- Expected output.
+- Actual output.
+- Test case results.
+- Submit code.
+
+Implement secure code execution through an isolated execution service or sandbox.
+
+NEVER execute student code directly inside the main Express backend.
+
+Use an external execution provider with an appropriate free tier, or a properly isolated local execution service.
+
+Support hidden test cases and visible test cases.
+
+Do not reveal hidden test cases to students.
+
+# PHASE 8: CAMERA AND MICROPHONE EXAMINATION MONITORING
+
+Add camera and microphone functionality to the examination system.
+
+Before the examination begins:
+
+1. Display examination instructions.
+2. Request camera permission.
+3. Request microphone permission.
+4. Display a camera preview.
+5. Check microphone input availability.
+6. Allow the student to test both devices.
+7. Start the examination only after the required checks pass.
+
+Camera functionality:
+- Live webcam preview.
+- Periodic monitoring snapshots or supported live analysis.
+- Detect whether a face is visible.
+- Detect possible multiple faces.
+- Detect when the student leaves the camera frame.
+- Record examination monitoring events.
+
+Microphone functionality:
+- Request microphone access.
+- Detect audio input activity.
+- Monitor unusual audio activity.
+- Record timestamped monitoring events.
+
+Monitoring requirements:
+
+- Show a visible camera and microphone status indicator.
+- Inform students what is being monitored.
+- Obtain explicit consent before starting.
+- Provide a privacy policy.
+- Do not secretly record students.
+- Do not store raw audio or video by default.
+- Prefer local processing and timestamped event metadata.
+- If snapshots or recordings are enabled, use explicit consent, encryption, retention policies, and access restrictions.
+- Provide an authorized exam administrator with monitoring-event summaries.
+
+Create a proctoring event system:
+
+Examples:
+- Camera permission denied.
+- Camera disconnected.
+- Face not visible.
+- Multiple faces detected.
+- Microphone disconnected.
+- Unusual audio activity.
+
+IMPORTANT:
+Treat these as review flags, not automatic proof of cheating.
+
+Do not automatically disqualify students based only on camera or microphone detection.
+
+Include fallback handling for unsupported devices and browser permission errors.
+
+# PHASE 9: AI EXAM EVALUATION ENGINE
+
+Develop a separate AI evaluation service.
+
+The AI must evaluate:
+
+MCQ:
+- Automatically compare selected answers with answer keys.
+- Calculate marks.
+- Apply configured negative marking.
+
+Coding:
+- Execute code against test cases in a secure sandbox.
+- Evaluate output correctness.
+- Check edge cases.
+- Calculate marks using predefined rubrics.
+- Generate improvement feedback.
+
+Technical answers:
+- Compare the student's response against a reference answer.
+- Evaluate correctness.
+- Evaluate completeness.
+- Award partial marks.
+- Explain missing concepts.
+
+Communication:
+- Evaluate written communication responses.
+- Optionally evaluate recorded responses only with explicit consent.
+- Assess clarity, relevance, grammar, and structure.
+- Do not claim objective accent or personality assessment.
+
+AI evaluation output:
+
+- Total score.
+- Maximum marks.
+- Correct answers.
+- Incorrect answers.
+- Partially correct answers.
+- Skill-wise performance.
+- Strengths.
+- Weaknesses.
+- Suggested improvements.
+- Recommended topics for revision.
+
+Important evaluation rules:
+
+- AI must not invent marks.
+- Use deterministic answer keys for MCQs.
+- Use actual test-case results for coding marks.
+- Use defined rubrics for subjective answers.
+- Store evaluation results in MongoDB.
+- Maintain an evaluation history.
+- Allow authorized admin review and correction.
+
+# PHASE 10: STUDENT DASHBOARD
+
+Build a personalized dashboard.
+
+Display:
+
+- Welcome message.
+- Selected career goal.
+- Roadmap completion percentage.
+- Daily assignment.
+- Upcoming examinations.
+- Total exams attended.
+- Average examination score.
+- Coding performance.
+- MCQ performance.
+- Current learning streak.
+- Recent submissions.
+- AI-generated learning recommendations.
+
+Use interactive charts for student progress.
+
+# PHASE 11: ADMIN DASHBOARD
+
+Create a separate admin login and dashboard.
+
+Admin capabilities:
+
+- View registered students.
+- Search students.
+- View student profiles.
+- View selected career goals.
+- Monitor roadmap progress.
+- View assignment submissions.
+- View exam results.
+- Review AI evaluation.
+- Review flagged proctoring events.
+- Manage question banks.
+- Create examinations.
+- Manage assignment schedules.
+- Manage career roadmaps.
+
+Use role-based permissions.
+
+A student must never access admin endpoints.
+
+# PHASE 12: MONGODB DATABASE ARCHITECTURE
+
+Use my locally installed MongoDB server.
+
+Default development connection:
+
+mongodb://127.0.0.1:27017/careerpath_ai
+
+Create a database named:
+
+careerpath_ai
+
+Create appropriate collections:
+
+1. users
+2. studentProfiles
+3. careerRoadmaps
+4. roadmapProgress
+5. assignments
+6. assignmentSubmissions
+7. examinations
+8. questions
+9. examAttempts
+10. examResults
+11. aiEvaluations
+12. proctoringEvents
+13. learningStreaks
+14. notifications
+
+Define proper Mongoose schemas.
+
+Implement:
+- Validation.
+- Unique indexes.
+- Relationships using ObjectId references.
+- Timestamps.
+- Pagination.
+- Error handling.
+
+Store all required student information and learning progress in MongoDB.
+
+Never store plain-text passwords or expose AI API keys.
+
+Create a database setup guide for Windows and MongoDB Compass.
+
+# PHASE 13: BACKEND API DEVELOPMENT
+
+Organize backend into modular folders:
+
+- controllers
+- routes
+- models
+- middleware
+- services
+- config
+- validators
+- utils
+
+Create REST APIs for:
+
+Authentication:
+- POST /api/auth/signup
+- POST /api/auth/login
+- POST /api/auth/logout
+- GET /api/auth/me
+
+Students:
+- GET /api/students/profile
+- PUT /api/students/profile
+
+Career roadmaps:
+- GET /api/roadmaps
+- GET /api/roadmaps/:id
+- PUT /api/roadmaps/:id/progress
+
+Assignments:
+- GET /api/assignments/daily
+- POST /api/assignments/:id/submit
+- GET /api/assignments/history
+
+Examinations:
+- GET /api/exams
+- GET /api/exams/:id
+- POST /api/exams/:id/start
+- POST /api/exams/:id/submit
+- GET /api/exams/results/:attemptId
+
+AI:
+- POST /api/ai/evaluate
+- GET /api/ai/recommendations
+
+Admin:
+- GET /api/admin/students
+- GET /api/admin/results
+- POST /api/admin/exams
+- POST /api/admin/assignments
+
+Add authentication and authorization middleware to protected routes.
+
+# PHASE 14: SECURITY AND RELIABILITY
+
+Implement:
+
+- Password hashing.
+- Input validation.
+- Rate limiting.
+- Secure HTTP headers.
+- CORS configuration.
+- JWT expiration.
+- Role-based authorization.
+- Environment variable protection.
+- Secure file upload handling.
+- Exam attempt validation.
+- Server-side timer verification.
+- Duplicate submission prevention.
+- Secure code execution.
+- Database error handling.
+
+Never trust marks, timers, roles, or exam completion status sent directly by the frontend.
+
+# PHASE 15: TESTING AND QUALITY ASSURANCE
+
+Test the entire application.
+
+Authentication:
+- Successful signup.
+- Duplicate signup prevention.
+- Successful login.
+- Incorrect password.
+- Logout.
+- Protected routes.
+
+Database:
+- MongoDB connection.
+- Data persistence.
+- CRUD operations.
+- Invalid data handling.
+
+Career roadmap:
+- Career selection.
+- Roadmap retrieval.
+- Progress updates.
+- Completion tracking.
+
+Assignments:
+- Daily assignment generation.
+- Submission.
+- AI evaluation.
+- Marks persistence.
+
+Examination:
+- MCQ navigation.
+- Timer.
+- Coding editor.
+- Code execution.
+- Test cases.
+- Automatic submission.
+- Result generation.
+
+Camera and microphone:
+- Permission granted.
+- Permission denied.
+- Camera disconnected.
+- Microphone disconnected.
+- Monitoring event storage.
+
+Admin:
+- Role restrictions.
+- Student management.
+- Exam management.
+- Result review.
+
+Fix all critical errors before declaring the project complete.
+
+# PHASE 16: FINAL DELIVERY
+
+Deliver:
+
+1. Complete frontend source code.
+2. Complete backend source code.
+3. MongoDB models and database setup.
+4. AI evaluation integration.
+5. Career roadmap module.
+6. Daily assignment module.
+7. Coding and MCQ examination system.
+8. Camera and microphone monitoring.
+9. Admin dashboard.
+10. Testing documentation.
+11. README.md.
+12. .env.example.
+13. API documentation.
+14. DEVELOPMENT_PROGRESS.md.
+
+Provide simple Windows instructions:
+
+- How to install dependencies.
+- How to start MongoDB.
+- How to configure environment variables.
+- How to start the backend.
+- How to start the frontend.
+- How to access the application.
+- How to access MongoDB Compass.
+
+## FINAL DEVELOPMENT INSTRUCTIONS
+
+Follow these rules throughout development:
+
+1. Work from scratch.
+2. Never skip the planning stage.
+3. Design the complete UI before implementing the modules.
+4. Develop one module at a time.
+5. Connect every frontend feature to a working backend.
+6. Store persistent information in MongoDB.
+7. Implement real AI evaluation, not fake AI responses.
+8. Use secure code execution.
+9. Make camera and microphone permissions transparent.
+10. Test every module before proceeding.
+11. Fix errors rather than hiding them.
+12. Never replace a working module with a simplified mockup.
+13. Never hardcode student data or examination results.
+14. Maintain a professional, consistent UI.
+15. Use free or free-tier services wherever practical.
+
+FIRST TASK:
+
+Do not start generating application code immediately.
+
+Start by producing:
+
+A. Complete system architecture.
+B. Module dependency diagram.
+C. UI wireframes for all major pages.
+D. MongoDB database schema.
+E. Frontend and backend folder structure.
+F. API architecture.
+G. AI integration architecture.
+H. Development phases and testing plan.
+
+After presenting the architecture, begin PHASE 1 implementation and proceed sequentially.
+
+The final objective is a fully functional, professional AI-powered career learning and examination platform.
